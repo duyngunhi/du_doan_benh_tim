@@ -1,0 +1,2 @@
+Old Model F1: 0.8462
+New Model F1: 0.7568
